@@ -1,0 +1,24 @@
+{
+  "name": "qrcode-generator",
+  "version": "1.0.0",
+  "description": "Gerador de QR Code em TypeScript via CLI",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "generate": "ts-node src/index.ts"
+  },
+  "keywords": ["qrcode", "typescript", "cli", "generator"],
+  "author": "tamashiroBR",
+  "license": "MIT",
+  "dependencies": {
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/qrcode": "^1.5.5",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}

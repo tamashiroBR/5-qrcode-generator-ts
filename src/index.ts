@@ -42,12 +42,13 @@ class QRCodeGenerator {
         width: size,
         margin: 2,
         errorCorrectionLevel: errorCorrection,
-        type: 'image/png',
-        quality: 0.95,
+        type: 'png',
       });
 
+      const stats = fs.statSync(filepath);
       console.log(`✓ QR Code gerado com sucesso!`);
       console.log(`📁 Arquivo: ${filepath}`);
+      console.log(`📦 Tamanho: ${(stats.size / 1024).toFixed(1)} KB`);
     } catch (error) {
       console.error(`✗ Erro ao gerar QR Code:`, error);
     }
@@ -64,7 +65,7 @@ class QRCodeGenerator {
           width: 300,
           margin: 2,
           errorCorrectionLevel: 'M',
-          type: 'image/png',
+          type: 'png',
         });
         console.log(`✓ [${i + 1}/${items.length}] ${item.filename}`);
       } catch (error) {
@@ -72,7 +73,7 @@ class QRCodeGenerator {
       }
     }
 
-    console.log(`\n✓ Lote concluído!`);
+    console.log(`\n✓ Lote concluído! ${items.length} arquivos gerados.`);
   }
 
   async interactive(): Promise<void> {

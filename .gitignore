@@ -80,12 +80,16 @@ Gemfile.lock
 .project
 .classpath
 
-# Dados e logs
-*.json
+# Dados e logs (arquivos gerados/de saída)
 *.csv
 *.dat
 *.log
 *.db
+
+# Ignorar JSONs de dados gerados, mas manter arquivos de configuração
+!package.json
+!tsconfig.json
+!*.config.json
 
 # Temporários
 tmp/
