@@ -22,7 +22,7 @@ Uma ferramenta CLI robusta construída em TypeScript para gerar QR Codes a parti
 1. Clone o repositório
 2. Navegue até o diretório do projeto:
    ```bash
-   cd 5-qrcode-generator-ts
+   cd qrcode-generator-ts
    ```
 3. Instale as dependências:
    ```bash
