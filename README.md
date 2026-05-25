@@ -38,13 +38,6 @@ Uma ferramenta CLI robusta construída em TypeScript para gerar QR Codes a parti
    npm start
    ```
 
-## 💻 Uso via CLI Direta
-
-Você pode pular o menu interativo passando argumentos diretamente:
-```bash
-npm run dev "https://github.com" meu-github.png
-```
-
 ## 📄 Licença
 
 Este projeto está sob a licença MIT.
